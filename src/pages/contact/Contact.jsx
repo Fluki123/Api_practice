@@ -2,7 +2,7 @@ import Cards from "../../Components/Cards";
 import { useState, useEffect } from "react";
 import axios from "axios";
 
-const Contact = () => {
+const Cowboy = () => {
     const [data, setData] = useState(null)
     const baseUrl = "https://api.tenrai.org/v1"
 
@@ -28,7 +28,7 @@ const Contact = () => {
     )
 }
 
-export default Contact
+export default Cowboy
 
 
 
