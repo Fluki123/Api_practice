@@ -4,13 +4,13 @@ import { useState, useEffect } from 'react';
 
 const Greetings = ({ pageTitle, name, cemail, bio, aboutme}) => {
         // console.log(pageTitle)
-        const [Fname, setName] = useState("Author");
-        const [Comemail, setComemail] = useState("author@example.com");
-        const [Combio, setCombio] = useState("Try");
+        // const [Fname, setName] = useState("Author");
+        // const [Comemail, setComemail] = useState("author@example.com");
+        // const [Combio, setCombio] = useState("Try");
 
-        const [about, setAbout] = useState(aboutme);
+        // const [about, setAbout] = useState(aboutme);
 
-        const [contact, setContact] = useState("Number");
+        // const [contact, setContact] = useState("Number");
 
 
 
