@@ -6,9 +6,9 @@ function App() {
   return (
     <>
       <nav>
-        <NavLink to ="/" >home</NavLink>
-        <NavLink to="/about" >about</NavLink>
-        <NavLink to="/contact" >contact</NavLink>
+        <NavLink to ="/" >dragonball</NavLink>
+        <NavLink to="/about" >naruto</NavLink>
+        <NavLink to="/contact" >cowboy</NavLink>
       </nav>
       <Outlet />
     </>

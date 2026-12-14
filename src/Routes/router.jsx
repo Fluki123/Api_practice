@@ -1,7 +1,8 @@
 import { createBrowserRouter } from 'react-router-dom'
 import App from "../App"
 import Home from "../pages/home/home"
-import About from "../pages/about/about"
+import DragonBall from "../pages/home/home"
+import Naruto from "../pages/about/about"
 import Contact from "../pages/contact/contact"
 
 const router = createBrowserRouter( [
@@ -9,8 +10,8 @@ const router = createBrowserRouter( [
         path: '/',
         element: <App/>,
         children: [
-            { index: true, element: <Home/> },
-            { path: 'about', element: <About/> },
+            { index: true, element: <DragonBall/> },
+            { path: 'about', element: <Naruto/> },
             { path: 'contact', element: <Contact/> }
         ]
     }

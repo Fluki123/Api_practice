@@ -1,34 +1,31 @@
-import Greeting from "../../Components/Greeting";
-import { useState } from "react";
 import Cards from "../../Components/Cards";
-import axois from "axios";
+import { useState, useEffect } from "react";
+import axios from "axios";
 
-
-const  Contact = () => {
+const Contact = () => {
     const [data, setData] = useState(null)
-    const baseUrl = "https://dattebayo-api.onrender.com"
+    const baseUrl = "https://api.tenrai.org/v1"
 
     const fetchData = async () => {
       try{
-          const apiResdata = await axois.get(`${baseUrl}/characters`)
-          console.log("Fetched data:", apiResdata)
-          setData(apiResdata.data.items)
-          console.log("Data state updated:", data)
+          const apiResdata = await axios.get(`${baseUrl}/anime/1`)
+          setData(apiResdata.data.data)
       }
-       catch(error){
-        console.error("Error fecthing data:", error)
-       }
+      catch(error){
+        console.error("Error fetching data:", error)
+      }
     }
 
     useEffect(() => {
         fetchData();
     }, []);
-      return (
-        <>
-        <h1>Contact Page</h1>
-        {/* <Greeting pageTitle="Contact" name={name} cemail="Company" bio="Bio"/> */}
-     </>
-      )
+
+    return (
+      <>
+        <h1>Cowboy Bebop</h1>
+        <Cards animeData={data}/>
+      </>
+    )
 }
 
 export default Contact

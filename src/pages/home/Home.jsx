@@ -3,7 +3,7 @@ import Cards from "../../Components/Cards";
 import { useState, useEffect } from "react";
 import axois from "axios";
 
-const Home = () => {
+const DragonBall = () => {
     const [data, setData] = useState(null)
     const baseUrl = "https://dragonball-api.com/api"
 
@@ -25,7 +25,7 @@ const Home = () => {
 
   return (
     <>
-        <h1>Home Page</h1>
+        <h1>DragonBall</h1>
         {/* <Greeting pageTitle="Home" name = "Raymark"/> */}
 
         <Cards  dragonballData  ={data}/>
@@ -35,7 +35,7 @@ const Home = () => {
   )
 
 }
-export default Home;
+export default DragonBall;
 
 
   // const [name, setName] = useState("Author");

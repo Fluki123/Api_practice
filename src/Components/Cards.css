@@ -31,3 +31,26 @@
     text-align: center;
     color:dimgray;
 }
+
+.anime-card{
+    height: auto;
+    padding-bottom: 8px;
+}
+
+
+.anime-card{
+    width: 450px;
+    height: auto;
+    padding-bottom: 12px;
+}
+
+.anime-card img{
+    width: 220px;
+    height: auto;
+    margin: 12px auto;
+}
+
+.anime-card .synopsis{
+    text-align: left;
+    margin-top: 12px;
+}

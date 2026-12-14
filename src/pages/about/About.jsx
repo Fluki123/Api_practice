@@ -1,15 +1,31 @@
-import Greeting from "../../Components/Greeting";
-import { useState } from "react";
+import Cards from "../../Components/Cards";
+import { useState, useEffect } from "react";
+import axios from "axios";
 
-function About() {
-      const [name, setName] = useState("Hi am Raymark");
-      return (
-        <>
-        <h1>About Page</h1>
-        {/* <Greeting pageTitle="About" name={name} aboutme="Education EVSU age 21"/> */}
-      
-     </>
-      )
+function Naruto() {
+    const [data, setData] = useState(null)
+    const baseUrl = "https://dattebayo-api.onrender.com"
+
+    const fetchData = async () => {
+      try{
+          const apiResdata = await axios.get(`${baseUrl}/characters`)
+          setData(apiResdata.data.characters)
+      }
+      catch(error){
+        console.error("Error fetching data:", error)
+      }
+    }
+
+    useEffect(() => {
+        fetchData();
+    }, []);
+
+    return (
+      <>
+        <h1>Naruto</h1>
+        <Cards narutoData={data}/>
+      </>
+    )
 }
 
-export default About
+export default Naruto
