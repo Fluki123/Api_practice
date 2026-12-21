@@ -38,10 +38,7 @@ const Cards = ({ dragonballData,  narutoData, animeData }) => {
         <p className='synopsis'>{animeData.synopsis}</p>
       </div>
       )}
-
     </div>
-
   )
 }
-
 export default Cards
